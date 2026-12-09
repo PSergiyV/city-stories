@@ -10,7 +10,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "01_prague_castle.webp",
+      "thumbnail": "01_prague_castle_thumb.webp",
+      "jpeg": "01_prague_castle.jpg",
+      "thumbnail_jpeg": "01_prague_castle_thumb.jpg"
     },
     {
       "id": 2,
@@ -18,7 +22,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "02_vltava_river.webp",
+      "thumbnail": "02_vltava_river_thumb.webp",
+      "jpeg": "02_vltava_river.jpg",
+      "thumbnail_jpeg": "02_vltava_river_thumb.jpg"
     },
     {
       "id": 3,
@@ -26,7 +34,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "03_medieval_cellars.webp",
+      "thumbnail": "03_medieval_cellars_thumb.webp",
+      "jpeg": "03_medieval_cellars.jpg",
+      "thumbnail_jpeg": "03_medieval_cellars_thumb.jpg"
     },
     {
       "id": 4,
@@ -34,7 +46,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "04_old_town_square.webp",
+      "thumbnail": "04_old_town_square_thumb.webp",
+      "jpeg": "04_old_town_square.jpg",
+      "thumbnail_jpeg": "04_old_town_square_thumb.jpg"
     },
     {
       "id": 5,
@@ -42,7 +58,11 @@
       "selection": "Третий вариант последней подборки ратуши: фасад и архитектурные детали, без сильной перспективы",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "05_old_town_hall.webp",
+      "thumbnail": "05_old_town_hall_thumb.webp",
+      "jpeg": "05_old_town_hall.jpg",
+      "thumbnail_jpeg": "05_old_town_hall_thumb.jpg"
     },
     {
       "id": 6,
@@ -50,7 +70,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "06_astronomical_clock.webp",
+      "thumbnail": "06_astronomical_clock_thumb.webp",
+      "jpeg": "06_astronomical_clock.jpg",
+      "thumbnail_jpeg": "06_astronomical_clock_thumb.jpg"
     },
     {
       "id": 7,
@@ -58,7 +82,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "07_clock_figures.webp",
+      "thumbnail": "07_clock_figures_thumb.webp",
+      "jpeg": "07_clock_figures.jpg",
+      "thumbnail_jpeg": "07_clock_figures_thumb.jpg"
     },
     {
       "id": 8,
@@ -66,7 +94,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "08_tyn_church.webp",
+      "thumbnail": "08_tyn_church_thumb.webp",
+      "jpeg": "08_tyn_church.jpg",
+      "thumbnail_jpeg": "08_tyn_church_thumb.jpg"
     },
     {
       "id": 9,
@@ -74,7 +106,11 @@
       "selection": "Первый вариант подборки памятника: крупный план, лето, без снега",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "09_jan_hus_monument.webp",
+      "thumbnail": "09_jan_hus_monument_thumb.webp",
+      "jpeg": "09_jan_hus_monument.jpg",
+      "thumbnail_jpeg": "09_jan_hus_monument_thumb.jpg"
     },
     {
       "id": 10,
@@ -82,7 +118,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "10_execution_memorial_crosses.webp",
+      "thumbnail": "10_execution_memorial_crosses_thumb.webp",
+      "jpeg": "10_execution_memorial_crosses.jpg",
+      "thumbnail_jpeg": "10_execution_memorial_crosses_thumb.jpg"
     },
     {
       "id": 11,
@@ -90,7 +130,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "11_ungelt_courtyard.webp",
+      "thumbnail": "11_ungelt_courtyard_thumb.webp",
+      "jpeg": "11_ungelt_courtyard.jpg",
+      "thumbnail_jpeg": "11_ungelt_courtyard_thumb.jpg"
     },
     {
       "id": 12,
@@ -98,7 +142,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "12_granovsky_palace.webp",
+      "thumbnail": "12_granovsky_palace_thumb.webp",
+      "jpeg": "12_granovsky_palace.jpg",
+      "thumbnail_jpeg": "12_granovsky_palace_thumb.jpg"
     },
     {
       "id": 13,
@@ -106,7 +154,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "13_old_town_bridge_tower.webp",
+      "thumbnail": "13_old_town_bridge_tower_thumb.webp",
+      "jpeg": "13_old_town_bridge_tower.jpg",
+      "thumbnail_jpeg": "13_old_town_bridge_tower_thumb.jpg"
     },
     {
       "id": 14,
@@ -114,7 +166,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "14_charles_bridge.webp",
+      "thumbnail": "14_charles_bridge_thumb.webp",
+      "jpeg": "14_charles_bridge.jpg",
+      "thumbnail_jpeg": "14_charles_bridge_thumb.jpg"
     },
     {
       "id": 15,
@@ -122,7 +178,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "15_john_nepomuk_statue.webp",
+      "thumbnail": "15_john_nepomuk_statue_thumb.webp",
+      "jpeg": "15_john_nepomuk_statue.jpg",
+      "thumbnail_jpeg": "15_john_nepomuk_statue_thumb.jpg"
     },
     {
       "id": 16,
@@ -130,7 +190,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "16_bronze_reliefs.webp",
+      "thumbnail": "16_bronze_reliefs_thumb.webp",
+      "jpeg": "16_bronze_reliefs.jpg",
+      "thumbnail_jpeg": "16_bronze_reliefs_thumb.jpg"
     },
     {
       "id": 17,
@@ -138,7 +202,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "17_five_star_cross.webp",
+      "thumbnail": "17_five_star_cross_thumb.webp",
+      "jpeg": "17_five_star_cross.jpg",
+      "thumbnail_jpeg": "17_five_star_cross_thumb.jpg"
     },
     {
       "id": 18,
@@ -146,7 +214,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "18_lesser_town_bridge_towers.webp",
+      "thumbnail": "18_lesser_town_bridge_towers_thumb.webp",
+      "jpeg": "18_lesser_town_bridge_towers.jpg",
+      "thumbnail_jpeg": "18_lesser_town_bridge_towers_thumb.jpg"
     },
     {
       "id": 19,
@@ -154,7 +226,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "19_lesser_town_square.webp",
+      "thumbnail": "19_lesser_town_square_thumb.webp",
+      "jpeg": "19_lesser_town_square.jpg",
+      "thumbnail_jpeg": "19_lesser_town_square_thumb.jpg"
     },
     {
       "id": 20,
@@ -162,7 +238,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "20_st_nicholas_church.webp",
+      "thumbnail": "20_st_nicholas_church_thumb.webp",
+      "jpeg": "20_st_nicholas_church.jpg",
+      "thumbnail_jpeg": "20_st_nicholas_church_thumb.jpg"
     },
     {
       "id": 21,
@@ -170,7 +250,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "21_st_nicholas_interior.webp",
+      "thumbnail": "21_st_nicholas_interior_thumb.webp",
+      "jpeg": "21_st_nicholas_interior.jpg",
+      "thumbnail_jpeg": "21_st_nicholas_interior_thumb.jpg"
     },
     {
       "id": 22,
@@ -178,7 +262,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "22_wallenstein_palace.webp",
+      "thumbnail": "22_wallenstein_palace_thumb.webp",
+      "jpeg": "22_wallenstein_palace.jpg",
+      "thumbnail_jpeg": "22_wallenstein_palace_thumb.jpg"
     },
     {
       "id": 23,
@@ -186,7 +274,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "23_lobkowicz_palace_german_embassy.webp",
+      "thumbnail": "23_lobkowicz_palace_german_embassy_thumb.webp",
+      "jpeg": "23_lobkowicz_palace_german_embassy.jpg",
+      "thumbnail_jpeg": "23_lobkowicz_palace_german_embassy_thumb.jpg"
     },
     {
       "id": 24,
@@ -194,7 +286,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "24_nerudova_street.webp",
+      "thumbnail": "24_nerudova_street_thumb.webp",
+      "jpeg": "24_nerudova_street.jpg",
+      "thumbnail_jpeg": "24_nerudova_street_thumb.jpg"
     },
     {
       "id": 25,
@@ -202,7 +298,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "25_three_violins_sign.webp",
+      "thumbnail": "25_three_violins_sign_thumb.webp",
+      "jpeg": "25_three_violins_sign.jpg",
+      "thumbnail_jpeg": "25_three_violins_sign_thumb.jpg"
     },
     {
       "id": 26,
@@ -210,7 +310,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "26_golden_key_sign.webp",
+      "thumbnail": "26_golden_key_sign_thumb.webp",
+      "jpeg": "26_golden_key_sign.jpg",
+      "thumbnail_jpeg": "26_golden_key_sign_thumb.jpg"
     },
     {
       "id": 27,
@@ -218,7 +322,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "27_white_swan_sign.webp",
+      "thumbnail": "27_white_swan_sign_thumb.webp",
+      "jpeg": "27_white_swan_sign.jpg",
+      "thumbnail_jpeg": "27_white_swan_sign_thumb.jpg"
     },
     {
       "id": 28,
@@ -226,7 +334,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "28_national_theatre.webp",
+      "thumbnail": "28_national_theatre_thumb.webp",
+      "jpeg": "28_national_theatre.jpg",
+      "thumbnail_jpeg": "28_national_theatre_thumb.jpg"
     },
     {
       "id": 29,
@@ -234,7 +346,11 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "29_velvet_revolution.webp",
+      "thumbnail": "29_velvet_revolution_thumb.webp",
+      "jpeg": "29_velvet_revolution.jpg",
+      "thumbnail_jpeg": "29_velvet_revolution_thumb.jpg"
     },
     {
       "id": 30,
@@ -242,7 +358,12 @@
       "selection": "Согласованный сюжет первоначальной подборки",
       "source": null,
       "license": null,
-      "author": null
+      "author": null,
+      "filename": "30_prague_panorama.webp",
+      "thumbnail": "30_prague_panorama_thumb.webp",
+      "jpeg": "30_prague_panorama.jpg",
+      "thumbnail_jpeg": "30_prague_panorama_thumb.jpg"
     }
-  ]
+  ],
+  "cover_filename": "00_prague_cover.webp"
 }

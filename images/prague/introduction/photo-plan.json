@@ -1,0 +1,248 @@
+{
+  "tour": "Знакомство с Прагой",
+  "status": "Согласованный визуальный список; оригиналы не идентифицированы, лицензии не проверены, бинарные файлы не сохранены.",
+  "cover": "Карлов мост, Влтава и Пражский Град",
+  "display": "Подпись под большим фото, не поверх; максимум две строки; меняется вместе с фото.",
+  "photos": [
+    {
+      "id": 1,
+      "caption": "Пражский Град",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 2,
+      "caption": "Город на Влтаве",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 3,
+      "caption": "Средневековые подземелья",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 4,
+      "caption": "Староместская площадь",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 5,
+      "caption": "Староместская ратуша",
+      "selection": "Третий вариант последней подборки ратуши: фасад и архитектурные детали, без сильной перспективы",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 6,
+      "caption": "Астрономические часы Орлой",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 7,
+      "caption": "Фигуры астрономических часов",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 8,
+      "caption": "Тынский храм",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 9,
+      "caption": "Памятник Яну Гусу",
+      "selection": "Первый вариант подборки памятника: крупный план, лето, без снега",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 10,
+      "caption": "Двадцать семь крестов в мостовой",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 11,
+      "caption": "Купеческий двор Унгельт",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 12,
+      "caption": "Дворец Грановских",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 13,
+      "caption": "Староместская мостовая башня",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 14,
+      "caption": "Карлов мост",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 15,
+      "caption": "Статуя Яна Непомуцкого",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 16,
+      "caption": "Бронзовые таблички на постаменте",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 17,
+      "caption": "Крест с пятью звёздами",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 18,
+      "caption": "Малостранские мостовые башни",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 19,
+      "caption": "Малостранская площадь",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 20,
+      "caption": "Храм Святого Николая",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 21,
+      "caption": "Интерьер храма",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 22,
+      "caption": "Дворец Валленштейна",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 23,
+      "caption": "Дворец Лобковицев — посольство Германии",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 24,
+      "caption": "Улица Нерудова",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 25,
+      "caption": "Домовой знак «Три скрипки»",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 26,
+      "caption": "Домовой знак «Золотой ключ»",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 27,
+      "caption": "Домовой знак «Белый лебедь»",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 28,
+      "caption": "Национальный театр",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 29,
+      "caption": "Бархатная революция",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    },
+    {
+      "id": 30,
+      "caption": "Панорама Праги",
+      "selection": "Согласованный сюжет первоначальной подборки",
+      "source": null,
+      "license": null,
+      "author": null
+    }
+  ]
+}
